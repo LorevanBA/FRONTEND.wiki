@@ -1,0 +1,1 @@
+![](file:///C:/Users/usr/Downloads/Minuta%20de%20Meeting.pdf)
