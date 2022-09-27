@@ -1,1 +1,1 @@
-![](file:///C:/Users/usr/Downloads/Minuta%20de%20Meeting.pdf)
+![](https://drive.google.com/file/d/18ztfbseuVvVz60BFPtiy4JWMDT58nof9/view?usp=sharing)
